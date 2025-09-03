@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Reward Awaits - Claim Now</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'navy': '#0a1b2f',
+                        'teal': '#28c2a0',
+                        'orange': '#f5a623'
+                    },
+                    fontFamily: {
+                        'poppins': ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .pulse-glow {
+            animation: pulseGlow 2s infinite;
+        }
+        
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 20px rgba(40, 194, 160, 0.3); }
+            50% { box-shadow: 0 0 30px rgba(40, 194, 160, 0.6); }
+        }
+        
+        .card-glow {
+            border: 2px solid #28c2a0;
+            box-shadow: 0 0 20px rgba(40, 194, 160, 0.4);
+        }
+        
+        .hover-scale {
+            transition: all 0.3s ease;
+        }
+        
+        .hover-scale:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .claim-btn {
+            transition: all 0.3s ease;
+        }
+        
+        .claim-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(40, 194, 160, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-navy text-white font-poppins">
+    <div class="min-h-screen flex flex-col">
+        <div class="container mx-auto px-6 py-12 text-center">
+            <!-- Main Headline -->
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-teal to-orange bg-clip-text text-transparent">
+                Your Reward Awaits!
+            </h1>
+            
+            <!-- Subheadline -->
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 max-w-3xl mx-auto font-light">
+                Instant delivery, secure checkout — select below and claim.
+            </p>
+            
+            <!-- Countdown Timer -->
+            <div class="mb-12">
+                <p class="text-orange text-lg mb-4">⏰ Offer expires in:</p>
+                <div id="countdown" class="text-3xl md:text-4xl font-bold text-teal">
+                    <span id="hours">23</span>:<span id="minutes">59</span>:<span id="seconds">45</span>
+                </div>
+            </div>
+            
+            <!-- Why Choose Us Section -->
+            <div class="mb-16">
+                <h2 class="text-2xl font-semibold mb-8 text-white">Why you'll love this offer</h2>
+                <div class="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-teal rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">🔒</span>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">Secure</h3>
+                        <p class="text-gray-400">Protected checkout process</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">⚡</span>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">Instant</h3>
+                        <p class="text-gray-400">Immediate delivery to email</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-teal rounded-full flex items-center justify-center mx-auto mb-4">
+                            <span class="text-2xl">✓</span>
+                        </div>
+                        <h3 class="font-semibold text-lg mb-2">Verified</h3>
+                        <p class="text-gray-400">Trusted by thousands</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Reward Options Grid -->
+            <div class="max-w-6xl mx-auto mb-16">
+                <h2 class="text-3xl font-semibold mb-8 text-center">Choose your surprise</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Amazon Card -->
+                    <div class="reward-card bg-gray-800 rounded-xl p-6 hover-scale border-2 border-transparent">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-2xl">🛒</span>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Amazon</h3>
+                            <p class="text-gray-400 mb-6">Shop millions of products with your reward credit</p>
+                            <a href="https://rewarduplevel.com/aff_c?offer_id=76&aff_id=154513" target="_blank" class="claim-btn inline-block w-full bg-teal hover:bg-teal/80 text-white font-semibold py-3 px-6 rounded-lg text-center">
+                                Claim Now
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Gaming Card -->
+                    <div class="reward-card bg-gray-800 rounded-xl p-6 hover-scale border-2 border-transparent">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-2xl">🎮</span>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Gaming</h3>
+                            <p class="text-gray-400 mb-6">Level up with gaming credits and accessories</p>
+                            <a href="https://rewarduplevel.com/aff_c?offer_id=144&aff_id=154513" target="_blank" class="claim-btn inline-block w-full bg-teal hover:bg-teal/80 text-white font-semibold py-3 px-6 rounded-lg text-center">
+                                Claim Now
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Entertainment Card -->
+                    <div class="reward-card bg-gray-800 rounded-xl p-6 hover-scale border-2 border-transparent">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-2xl">🎬</span>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Entertainment</h3>
+                            <p class="text-gray-400 mb-6">Stream, watch, and enjoy premium content</p>
+                            <a href="https://rewarduplevel.com/aff_c?offer_id=358&aff_id=154513" target="_blank" class="claim-btn inline-block w-full bg-teal hover:bg-teal/80 text-white font-semibold py-3 px-6 rounded-lg text-center">
+                                Claim Now
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Food Credit Card -->
+                    <div class="reward-card bg-gray-800 rounded-xl p-6 hover-scale border-2 border-transparent">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-2xl">🍕</span>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Food Credit</h3>
+                            <p class="text-gray-400 mb-6">Satisfy your cravings with dining rewards</p>
+                            <a href="https://rewarrdsgiant.com/aff_c?offer_id=332&aff_id=154513" target="_blank" class="claim-btn inline-block w-full bg-teal hover:bg-teal/80 text-white font-semibold py-3 px-6 rounded-lg text-center">
+                                Claim Now
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Tech Accessory Card -->
+                    <div class="reward-card bg-gray-800 rounded-xl p-6 hover-scale border-2 border-transparent">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-2xl">📱</span>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Tech Accessory</h3>
+                            <p class="text-gray-400 mb-6">Upgrade your tech with premium accessories</p>
+                            <a href="https://rewarrdsgiant.com/aff_c?offer_id=366&aff_id=154513" target="_blank" class="claim-btn inline-block w-full bg-teal hover:bg-teal/80 text-white font-semibold py-3 px-6 rounded-lg text-center">
+                                Claim Now
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- Mystery Bonus Card -->
+                    <div class="reward-card bg-gray-800 rounded-xl p-6 hover-scale border-2 border-transparent">
+                        <div class="text-center">
+                            <div class="w-16 h-16 bg-orange rounded-full flex items-center justify-center mx-auto mb-4">
+                                <span class="text-2xl">🎁</span>
+                            </div>
+                            <h3 class="text-xl font-semibold mb-2">Mystery Bonus</h3>
+                            <p class="text-gray-400 mb-6">Surprise reward - could be anything amazing!</p>
+                            <a href="https://rewarrdsgiant.com/aff_c?offer_id=311&aff_id=154513" target="_blank" class="claim-btn inline-block w-full bg-teal hover:bg-teal/80 text-white font-semibold py-3 px-6 rounded-lg text-center">
+                                Claim Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Additional Trust Section -->
+            <div class="max-w-4xl mx-auto mb-16">
+                <div class="bg-gray-800 rounded-xl p-8 text-center">
+                    <h3 class="text-2xl font-semibold mb-4">Ready to claim your reward?</h3>
+                    <p class="text-gray-400 text-lg mb-6">Join thousands who have already claimed their rewards. No hidden fees, no complicated steps.</p>
+                    <div class="flex justify-center items-center space-x-8 text-sm text-gray-500">
+                        <div class="flex items-center">
+                            <span class="text-teal mr-2">✓</span>
+                            No signup required
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-teal mr-2">✓</span>
+                            Instant access
+                        </div>
+                        <div class="flex items-center">
+                            <span class="text-teal mr-2">✓</span>
+                            100% secure
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="mt-auto bg-gray-900 py-8">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="mb-4 md:mb-0">
+                        <p class="text-gray-400 text-sm">Making rewards simple and instant</p>
+                    </div>
+                    <div class="flex space-x-6">
+                        <a href="#" class="text-gray-400 hover:text-teal text-sm transition-colors">Privacy Policy</a>
+                        <a href="#" class="text-gray-400 hover:text-teal text-sm transition-colors">Terms of Service</a>
+                        <a href="#" class="text-gray-400 hover:text-teal text-sm transition-colors">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const tomorrow = new Date();
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            tomorrow.setHours(0, 0, 0, 0);
+            const distance = tomorrow.getTime() - now;
+            
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+            
+            document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+            
+            // Add pulse effect when less than 10 minutes
+            const countdownElement = document.getElementById('countdown');
+            if (hours === 0 && minutes < 10) {
+                countdownElement.classList.add('pulse-glow');
+            } else {
+                countdownElement.classList.remove('pulse-glow');
+            }
+        }
+        
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+        
+        // Card hover effects
+        document.querySelectorAll('.reward-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.classList.add('card-glow');
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.classList.remove('card-glow');
+            });
+        });
+        
+        // Add click tracking for analytics (optional)
+        document.querySelectorAll('.claim-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                // Optional: Add analytics tracking here
+                console.log('Reward claimed:', this.closest('.reward-card').querySelector('h3').textContent);
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9794b12481dd90a5',t:'MTc1Njg5NjY4Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
